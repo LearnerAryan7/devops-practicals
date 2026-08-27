@@ -1,1 +1,2 @@
 This is my First GIT PRACTical
+Git tracks changes using commits.
